@@ -30,9 +30,9 @@ h1, h2, h3, h4, h5, h6 {
 /* Custom button colors for the Subjects word cloud */
 #cloud a.btn,
 #clouddiv a.btn {
-  color: #ffffff;
-  background-color: #dc3545;
-  border-color: #dc3545;
+  color: #ffffff !important;
+  background-color: #dc3545 !important;
+  border-color: #dc3545 !important;
   border-radius: 20px; // Optional: makes tags pill-shaped
 }
 
@@ -40,7 +40,7 @@ h1, h2, h3, h4, h5, h6 {
 #cloud a.btn:focus,
 #clouddiv a.btn:hover,
 #clouddiv a.btn:focus {
-  color: #ffffff;
-  background-color: #1b4332;
-  border-color: #1b4332;
+  color: #ffffff !important;
+  background-color: #1b4332 !important;
+  border-color: #1b4332 !important;
 }
