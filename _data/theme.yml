@@ -8,12 +8,12 @@
 #
 # featured image is used in home page banner and in meta markup to represent the collection
 # use either an objectid (from an item in this collect), a relative location of an image in this repo, or a full url to an image elsewhere
-featured-image: psychiana013
+featured-image: psychiana022
 featured-image-alt-text: # add alt text if using url for featured-image (objectid will be automatic from metadata)
 # optional: add extra padding above collection title for a larger image feature. 
 home-title-y-padding: 4em # the margin from the top your title portion will appear.
 # optional: change position of background image, center, top, bottom
-home-banner-image-position: center # Default is center
+home-banner-image-position: top # Default is center
 
 
 ##########
@@ -108,7 +108,7 @@ navbar-background: bg-light
 bootswatch: sandstone # leave blank or comment out for plain bootstrap
 
 # THEME FONTS [optional!]
-base-font-size: 1.1em
+base-font-size: 1.2em
 text-color: "#595959"
 link-color: "#dc3545"
 base-font-family: # comment out for bootstrap defaults. e.g. Roboto
