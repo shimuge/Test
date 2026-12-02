@@ -44,3 +44,21 @@ h1, h2, h3, h4, h5, h6 {
   background-color: #1b4332 !important;
   border-color: #1b4332 !important;
 }
+
+/* Make all Browse page item cards equal height */
+#browseItems .card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Push the bottom metadata or button to the bottom of the card */
+#browseItems .card-body {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+#browseItems .card-body .btn {
+  margin-top: auto;
+}
