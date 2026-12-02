@@ -18,7 +18,7 @@ padding: 4em
 # Look in _includes/feature for options to easily add features to the page
 ---
 
-{% include feature/video.html objectid="psychiana001" width="50%" %}
+{% include feature/video.html objectid="psychiana001" width="65" %}
 
 ## About CollectionBuilder CSV
 
