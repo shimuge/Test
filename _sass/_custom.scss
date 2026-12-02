@@ -54,7 +54,7 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Force all top thumbnail images to the same height */
 #browseItems .card-img-top {
-  height: 550px !important; /* Adjust to your preferred height */
+  height: 400px !important; /* Adjust to your preferred height */
   width: 100% !important;
   object-fit: contain !important; /* Crops images cleanly without stretching; use 'contain' to show full image with padding */
 }
