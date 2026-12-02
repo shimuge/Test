@@ -56,7 +56,7 @@ h1, h2, h3, h4, h5, h6 {
 #browseItems .card-img-top {
   height: 220px; /* Adjust to your preferred height */
   width: 100%;
-  object-fit: cover; /* Crops images cleanly without stretching; use 'contain' to show full image with padding */
+  object-fit: contain; /* Crops images cleanly without stretching; use 'contain' to show full image with padding */
 }
 
 /* Push the bottom metadata or button to the bottom of the card */
